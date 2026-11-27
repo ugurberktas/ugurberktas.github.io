@@ -24,7 +24,6 @@
       focus: '  focus: ["Linux", "Cloud", "Kubernetes", "CI/CD", "Observability"],\n',
       status: '  status: "Öğreniyor. Üretiyor. İyileştiriyor."\n',
       ending: '};\n\n',
-      persistence: '// Ayakkabıma taş girse de koşmaya devam ederim.\n\n',
       reliability: 'while (!system.isReliable()) {\n  observe();\n  debug();\n  automate();\n  improve();\n}\n\n',
       goalPrefix: 'goal = "',
       goalDraft: 'Çalışan sistemler',
@@ -39,7 +38,6 @@
       focus: '  focus: ["Linux", "Cloud", "Kubernetes", "CI/CD", "Observability"],\n',
       status: '  status: "Learning. Building. Improving."\n',
       ending: '};\n\n',
-      persistence: '// I keep running, even with a stone in my shoe.\n\n',
       reliability: 'while (!system.isReliable()) {\n  observe();\n  debug();\n  automate();\n  improve();\n}\n\n',
       goalPrefix: 'goal = "',
       goalDraft: 'Systems that work',
@@ -61,7 +59,6 @@
     { action: 'type', field: 'status', speed: 22 },
     { action: 'type', field: 'ending', speed: 28 },
     { action: 'wait', duration: 260 },
-    { action: 'type', field: 'persistence', speed: 24 },
     { action: 'type', field: 'reliability', speed: 18 },
     { action: 'type', field: 'goalPrefix', speed: 30 },
     { action: 'type', field: 'goalDraft', speed: 34 },
@@ -468,7 +465,6 @@
       + content.focus
       + content.status
       + content.ending
-      + content.persistence
       + content.reliability
       + content.goalPrefix
       + content.goalFinal

@@ -137,7 +137,9 @@
       'section-contact':        'İletişim<span class="hl"> & Bağlantı</span>',
       'contact-headline':       'Hadi Birlikte Harika Şeyler Yapalım',
       'contact-subtext':        'DevOps, Cloud veya sistem altyapısı projelerinizde işbirliği için benimle iletişime geçin.',
-      'footer-copy':            '\u00a9 {year} Uğur Berktaş. Tüm hakları saklıdır.'
+      'footer-copy':            '\u00a9 {year} Uğur Berktaş. Tüm hakları saklıdır.',
+      'footer-analytics-text':  'Bu sitede çerez kullanılmadan ve IP adresi saklanmadan temel ziyaret istatistikleri tutulur; günlük ziyaretçi kodları 7 gün, özet istatistikler 90 gün saklanır.',
+      'footer-analytics-optout':'Ziyaretçi takibini kapat'
     },
 
     en: {
@@ -274,7 +276,9 @@
       'section-contact':        'Contact<span class="hl"> & Connect</span>',
       'contact-headline':       'Let\'s Build Great Things Together',
       'contact-subtext':        'Feel free to reach out for DevOps, Cloud or infrastructure collaboration.',
-      'footer-copy':            '\u00a9 {year} Uğur Berktaş. All rights reserved.'
+      'footer-copy':            '\u00a9 {year} Uğur Berktaş. All rights reserved.',
+      'footer-analytics-text':  'This site collects basic visit statistics without cookies or storing IP addresses; daily visitor codes are kept for 7 days and summary statistics for 90 days.',
+      'footer-analytics-optout':'Disable visit tracking'
     }
   };
 

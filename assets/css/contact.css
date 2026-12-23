@@ -231,3 +231,33 @@ html.dark #footer {
   transform: translateY(-2px);
 }
 
+/* Privacy-friendly analytics notice */
+.footer-analytics-note {
+  max-width: 680px;
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer-analytics-link {
+  color: rgba(255, 255, 255, 0.68);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: rgba(255, 255, 255, 0.3);
+  margin-left: 4px;
+  white-space: nowrap;
+  transition:
+    color var(--transition-base),
+    text-decoration-color var(--transition-base);
+}
+
+.footer-analytics-link:hover,
+.footer-analytics-link:focus-visible {
+  color: var(--orange);
+  text-decoration-color: var(--orange);
+}
+
